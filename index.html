@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Radar de Ofertas 24H</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #f8fafc;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: #111827;
+        }
+
+        h1 {
+            color: #38bdf8;
+            font-size: 38px;
+        }
+
+        p {
+            line-height: 1.7;
+            color: #94a3b8;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 20px;
+            background: #422c0a;
+            color: #fbbf24;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111827;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>📡 Radar de Ofertas 24H</h1>
+
+    <p>
+        Plataforma inteligente de monitoramento
+        de preços e marketing de afiliados.
+    </p>
+
+    <span class="status">
+        Aplicação em desenvolvimento
+    </span>
+
+</header>
+
+<main>
+
+    <h2>Sobre a aplicação</h2>
+
+    <p>
+        O Radar de Ofertas 24H é um sistema desenvolvido
+        em Python e Flask para gerenciamento de produtos,
+        monitoramento de preços, identificação de ofertas
+        e organização de campanhas de marketing de afiliados.
+    </p>
+
+    <h2>Funcionalidades</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>📊 Painel administrativo</h3>
+            <p>
+                Gerenciamento centralizado de produtos,
+                marketplaces e contas de afiliados.
+            </p>
+            <p>Status: Implementado</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Segurança</h3>
+            <p>
+                Autenticação de administradores,
+                proteção de sessões e hash de senhas.
+            </p>
+            <p>Status: Implementado</p>
+        </div>
+
+        <div class="card">
+            <h3>🔗 Marketing de afiliados</h3>
+            <p>
+                Cadastro e gerenciamento de contas
+                de afiliados.
+            </p>
+            <p>Status: Implementado</p>
+        </div>
+
+        <div class="card">
+            <h3>📦 Monitoramento de produtos</h3>
+            <p>
+                Consulta de produtos utilizando
+                integrações oficiais autorizadas.
+            </p>
+            <p>Status: Em desenvolvimento</p>
+        </div>
+
+        <div class="card">
+            <h3>📈 Histórico de preços</h3>
+            <p>
+                Registro e análise da evolução dos preços
+                para identificação de oportunidades.
+            </p>
+            <p>Status: Em desenvolvimento</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Automação de ofertas</h3>
+            <p>
+                Identificação de promoções e divulgação
+                em canais autorizados.
+            </p>
+            <p>Status: Planejado</p>
+        </div>
+
+    </div>
+
+    <h2>Integração com Mercado Livre</h2>
+
+    <p>
+        A aplicação pretende utilizar os recursos
+        oficialmente autorizados da API do Mercado Livre,
+        respeitando suas políticas, permissões e limites
+        de utilização.
+    </p>
+
+    <h2>Tecnologias utilizadas</h2>
+
+    <p>
+        Python, Flask, SQLAlchemy, SQLite,
+        HTML, CSS e OAuth 2.0 (em desenvolvimento).
+    </p>
+
+</main>
+
+<footer>
+    Radar de Ofertas 24H © 2026
+    <br>
+    Projeto independente em desenvolvimento.
+</footer>
+
+</body>
+</html>
